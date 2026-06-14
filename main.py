@@ -224,7 +224,7 @@ else:
         if aqi_data:
             aqi, note, advisory = aqi_data
         else:
-            exit()
+            print("Search could not be completed because AQI data was unavailable.")
 
         history = load_history()
         history.append({
